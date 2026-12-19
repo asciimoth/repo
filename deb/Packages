@@ -70,46 +70,44 @@ Size: 5058086
 SHA256: 67f60961a5965b96e7156baf005543ab733242f09bc03ca06935c023d5e735fb
 
 Package: almagest-app
-Version: 0.2.0
+Version: 0.3.0
 Architecture: amd64
 Maintainer: AsciiMoth <ascii@moth.contact>
-Installed-Size: 8005
+Installed-Size: 8032
 Depends: libgtk-3-0, libwebkit2gtk-4.1-0
 Section: net
 Priority: optional
 Homepage: https://github.com/asciimoth/almagest
 Description: Desktop client for the Almagest administration API.
-Architecture-Variant: amd64v1
-Filename: pool/almagest-app_0.2.0_amd64_f571980d2d89.deb
-Size: 3379880
-SHA256: f571980d2d8905daab0d60ade4b652cc01d4465bb05f0c981b44747e78acbce3
+Filename: pool/almagest-app_0.3.0_amd64_2015a1419618.deb
+Size: 3382734
+SHA256: 2015a1419618e31d98148e66c5c3bfcc843292268d7084e9df50ccf4127ad73a
 
 Package: almagest
-Version: 0.2.0
+Version: 0.3.0
 Architecture: amd64
 Maintainer: AsciiMoth <ascii@moth.contact>
-Installed-Size: 73930
+Installed-Size: 95501
 Section: net
 Priority: optional
 Homepage: https://github.com/asciimoth/almagest
 Description: Userspace network graph daemon and administration client.
-Architecture-Variant: amd64v1
-Filename: pool/almagest_0.2.0_amd64_d1851da9828c.deb
-Size: 29062146
-SHA256: d1851da9828c3f106ec797f21274dd09fbea96259f4b906c22054412c59c1b61
+Filename: pool/almagest_0.3.0_amd64_9d8e6c8d0174.deb
+Size: 37302946
+SHA256: 9d8e6c8d01745765fb8ea18287a725361f58a555dc9871a0bed1e03ba107fb53
 
 Package: almagest
-Version: 0.2.0
+Version: 0.3.0
 Architecture: arm64
 Maintainer: AsciiMoth <ascii@moth.contact>
-Installed-Size: 44348
+Installed-Size: 61704
 Section: net
 Priority: optional
 Homepage: https://github.com/asciimoth/almagest
 Description: Userspace network graph daemon and administration client.
-Filename: pool/almagest_0.2.0_arm64_e8422867fad1.deb
-Size: 16640716
-SHA256: e8422867fad15936e8d27339a57c1ffd5e224f0e7304bbad2efbb5a3a394205c
+Filename: pool/almagest_0.3.0_arm64_0e9593aa36c9.deb
+Size: 22952676
+SHA256: 0e9593aa36c9dd852f804157ae7df2f291f19db3967904e368149d3e977095d0
 
 Package: ghrepo
 Version: 0.9.1

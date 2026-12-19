@@ -1,89 +1,5 @@
 schema: 1
 packages:
-    - path: deb/pool/aaa_2.1.0_amd64_4d8729f8dd8f.deb
-      url: https://github.com/asciimoth/aaa/releases/download/2.1.0/aaa_2.1.0_linux_amd64.deb
-      comment: Swiss Army knife for animated ascii art
-      source_url: https://github.com/asciimoth/aaa
-      tags:
-        - 3a
-        - animated-ascii-art
-        - ascii
-        - ascii-art
-        - ascii-graphics
-        - cli
-        - command-line
-        - fetch
-        - rendering
-        - rust
-        - rust-lang
-        - sysfetch
-        - unicode
-      sha256: 4d8729f8dd8fb12a1b104dc49d7f631d3be08b5ece449cda26c0f1f4b5de94d5
-      size: 5042328
-      source: upstream
-      state: retained
-      format: deb
-      identity:
-        name: aaa
-        version: 2.1.0
-        architecture: amd64
-      retained_at: "2026-11-11T17:03:21Z"
-    - path: deb/pool/aaa_2.1.0_arm64_0a0eea1c66c9.deb
-      url: https://github.com/asciimoth/aaa/releases/download/2.1.0/aaa_2.1.0_linux_arm64.deb
-      comment: Swiss Army knife for animated ascii art
-      source_url: https://github.com/asciimoth/aaa
-      tags:
-        - 3a
-        - animated-ascii-art
-        - ascii
-        - ascii-art
-        - ascii-graphics
-        - cli
-        - command-line
-        - fetch
-        - rendering
-        - rust
-        - rust-lang
-        - sysfetch
-        - unicode
-      sha256: 0a0eea1c66c937e6d52d43b86991b45ab253d05d4d1fc49942d338d7dbeaf05b
-      size: 4898686
-      source: upstream
-      state: retained
-      format: deb
-      identity:
-        name: aaa
-        version: 2.1.0
-        architecture: arm64
-      retained_at: "2026-11-11T17:03:21Z"
-    - path: deb/pool/aaa_2.1.0_i386_abca6faf42ea.deb
-      url: https://github.com/asciimoth/aaa/releases/download/2.1.0/aaa_2.1.0_linux_386.deb
-      comment: Swiss Army knife for animated ascii art
-      source_url: https://github.com/asciimoth/aaa
-      tags:
-        - 3a
-        - animated-ascii-art
-        - ascii
-        - ascii-art
-        - ascii-graphics
-        - cli
-        - command-line
-        - fetch
-        - rendering
-        - rust
-        - rust-lang
-        - sysfetch
-        - unicode
-      sha256: abca6faf42ea05ee77c2768e70851d6e293dcf02e53b8d7c61aa237450161806
-      size: 5231670
-      source: upstream
-      state: retained
-      format: deb
-      identity:
-        name: aaa
-        version: 2.1.0
-        architecture: i386
-      retained_at: "2026-11-11T17:03:21Z"
     - path: deb/pool/aaa_2.1.0_riscv64gc_9453dde3e485.deb
       url: https://github.com/asciimoth/aaa/releases/download/2.1.0/aaa_2.1.0_linux_riscv64gc.deb
       comment: Swiss Army knife for animated ascii art
@@ -219,20 +135,6 @@ packages:
         name: aaa
         version: 2.2.0
         architecture: riscv64
-    - path: deb/pool/almagest-app_0.1.0_amd64_769e4453955d.deb
-      url: https://github.com/asciimoth/almagest/releases/download/v0.1.0/almagest-app_0.1.0_linux_amd64.deb
-      comment: WIP
-      source_url: https://github.com/asciimoth/almagest
-      sha256: 769e4453955dd9c190ad1e043e31c5ecc290fb921a5e5e088d994548076d3df2
-      size: 3379880
-      source: upstream
-      state: retained
-      format: deb
-      identity:
-        name: almagest-app
-        version: 0.1.0
-        architecture: amd64
-      retained_at: "2026-11-09T17:25:17Z"
     - path: deb/pool/almagest-app_0.2.0_amd64_f571980d2d89.deb
       url: https://github.com/asciimoth/almagest/releases/download/v0.2.0/almagest-app_0.2.0_linux_amd64.deb
       comment: Visual network toolkit based on a node graph.
@@ -254,40 +156,40 @@ packages:
       sha256: f571980d2d8905daab0d60ade4b652cc01d4465bb05f0c981b44747e78acbce3
       size: 3379880
       source: upstream
-      state: active
+      state: retained
       format: deb
       identity:
         name: almagest-app
         version: 0.2.0
         architecture: amd64
-    - path: deb/pool/almagest_0.1.0_amd64_ac05cd260dfa.deb
-      url: https://github.com/asciimoth/almagest/releases/download/v0.1.0/almagest_0.1.0_linux_amd64.deb
-      comment: WIP
+      retained_at: "2026-12-19T18:44:11Z"
+    - path: deb/pool/almagest-app_0.3.0_amd64_2015a1419618.deb
+      url: https://github.com/asciimoth/almagest/releases/download/v0.3.0/almagest-app_0.3.0_linux_amd64.deb
+      comment: '[WIP pre-alpha] Visual network toolkit based on a node graph.'
       source_url: https://github.com/asciimoth/almagest
-      sha256: ac05cd260dfa258214f228a2073a5f87e2caabf94d5b315d89f3dbebca981d0e
-      size: 28078728
+      tags:
+        - dns
+        - firewall
+        - golang
+        - gonnect
+        - networking
+        - node-editor
+        - proxy
+        - routing
+        - socks
+        - tcp-ip-stack
+        - tor
+        - vpn
+        - wireguard
+      sha256: 2015a1419618e31d98148e66c5c3bfcc843292268d7084e9df50ccf4127ad73a
+      size: 3382734
       source: upstream
-      state: retained
+      state: active
       format: deb
       identity:
-        name: almagest
-        version: 0.1.0
+        name: almagest-app
+        version: 0.3.0
         architecture: amd64
-      retained_at: "2026-11-09T17:25:17Z"
-    - path: deb/pool/almagest_0.1.0_arm64_ccbc9eb6ac9f.deb
-      url: https://github.com/asciimoth/almagest/releases/download/v0.1.0/almagest_0.1.0_linux_arm64.deb
-      comment: WIP
-      source_url: https://github.com/asciimoth/almagest
-      sha256: ccbc9eb6ac9fcc9202063732ace557ac6da6bb4ed9a68a57c27c6dca1a326dae
-      size: 15821036
-      source: upstream
-      state: retained
-      format: deb
-      identity:
-        name: almagest
-        version: 0.1.0
-        architecture: arm64
-      retained_at: "2026-11-09T17:25:17Z"
     - path: deb/pool/almagest_0.2.0_amd64_d1851da9828c.deb
       url: https://github.com/asciimoth/almagest/releases/download/v0.2.0/almagest_0.2.0_linux_amd64.deb
       comment: Visual network toolkit based on a node graph.
@@ -309,12 +211,13 @@ packages:
       sha256: d1851da9828c3f106ec797f21274dd09fbea96259f4b906c22054412c59c1b61
       size: 29062146
       source: upstream
-      state: active
+      state: retained
       format: deb
       identity:
         name: almagest
         version: 0.2.0
         architecture: amd64
+      retained_at: "2026-12-19T18:44:11Z"
     - path: deb/pool/almagest_0.2.0_arm64_e8422867fad1.deb
       url: https://github.com/asciimoth/almagest/releases/download/v0.2.0/almagest_0.2.0_linux_arm64.deb
       comment: Visual network toolkit based on a node graph.
@@ -336,224 +239,67 @@ packages:
       sha256: e8422867fad15936e8d27339a57c1ffd5e224f0e7304bbad2efbb5a3a394205c
       size: 16640716
       source: upstream
-      state: active
+      state: retained
       format: deb
       identity:
         name: almagest
         version: 0.2.0
         architecture: arm64
-    - path: deb/pool/ghrepo_0.6.1_amd64_0f343acdbb7a.deb
-      url: https://github.com/asciimoth/ghrepo/releases/download/v0.6.1/ghrepo_0.6.1_amd64.deb
-      comment: WIP Tool for hosting deb/rm repos on GH pages
-      source_url: https://github.com/asciimoth/ghrepo
-      sha256: 0f343acdbb7aea1f4082040ea8a2e7c959026749b80540f465274150916f705b
-      size: 4706038
+      retained_at: "2026-12-19T18:44:11Z"
+    - path: deb/pool/almagest_0.3.0_amd64_9d8e6c8d0174.deb
+      url: https://github.com/asciimoth/almagest/releases/download/v0.3.0/almagest_0.3.0_linux_amd64.deb
+      comment: '[WIP pre-alpha] Visual network toolkit based on a node graph.'
+      source_url: https://github.com/asciimoth/almagest
+      tags:
+        - dns
+        - firewall
+        - golang
+        - gonnect
+        - networking
+        - node-editor
+        - proxy
+        - routing
+        - socks
+        - tcp-ip-stack
+        - tor
+        - vpn
+        - wireguard
+      sha256: 9d8e6c8d01745765fb8ea18287a725361f58a555dc9871a0bed1e03ba107fb53
+      size: 37302946
       source: upstream
-      state: retained
+      state: active
       format: deb
       identity:
-        name: ghrepo
-        version: 0.6.1
+        name: almagest
+        version: 0.3.0
         architecture: amd64
-      retained_at: "2026-11-09T17:25:17Z"
-    - path: deb/pool/ghrepo_0.6.1_arm64_dccac5564fc2.deb
-      url: https://github.com/asciimoth/ghrepo/releases/download/v0.6.1/ghrepo_0.6.1_arm64.deb
-      comment: WIP Tool for hosting deb/rm repos on GH pages
-      source_url: https://github.com/asciimoth/ghrepo
-      sha256: dccac5564fc2353730b050529d83665bae678cde5b8baca8d8b0256fee3223d1
-      size: 4249110
+    - path: deb/pool/almagest_0.3.0_arm64_0e9593aa36c9.deb
+      url: https://github.com/asciimoth/almagest/releases/download/v0.3.0/almagest_0.3.0_linux_arm64.deb
+      comment: '[WIP pre-alpha] Visual network toolkit based on a node graph.'
+      source_url: https://github.com/asciimoth/almagest
+      tags:
+        - dns
+        - firewall
+        - golang
+        - gonnect
+        - networking
+        - node-editor
+        - proxy
+        - routing
+        - socks
+        - tcp-ip-stack
+        - tor
+        - vpn
+        - wireguard
+      sha256: 0e9593aa36c9dd852f804157ae7df2f291f19db3967904e368149d3e977095d0
+      size: 22952676
       source: upstream
-      state: retained
+      state: active
       format: deb
       identity:
-        name: ghrepo
-        version: 0.6.1
+        name: almagest
+        version: 0.3.0
         architecture: arm64
-      retained_at: "2026-11-09T17:25:17Z"
-    - path: deb/pool/ghrepo_0.7.0_amd64_907698ea96ce.deb
-      url: https://github.com/asciimoth/ghrepo/releases/download/v0.7.0/ghrepo_0.7.0_amd64.deb
-      comment: Tool for hosting deb/rm repos on GH pages
-      source_url: https://github.com/asciimoth/ghrepo
-      tags:
-        - apt
-        - cli
-        - deb
-        - dnf
-        - github-pages
-        - gpg
-        - package-repository
-        - rpm
-      sha256: 907698ea96ceeee69a80562ca5f8823fe47a0682663a9d014aa62f88aa658772
-      size: 4706096
-      source: upstream
-      state: retained
-      format: deb
-      identity:
-        name: ghrepo
-        version: 0.7.0
-        architecture: amd64
-      retained_at: "2026-11-09T17:25:17Z"
-    - path: deb/pool/ghrepo_0.7.0_arm64_adc2d09bbffa.deb
-      url: https://github.com/asciimoth/ghrepo/releases/download/v0.7.0/ghrepo_0.7.0_arm64.deb
-      comment: Tool for hosting deb/rm repos on GH pages
-      source_url: https://github.com/asciimoth/ghrepo
-      tags:
-        - apt
-        - cli
-        - deb
-        - dnf
-        - github-pages
-        - gpg
-        - package-repository
-        - rpm
-      sha256: adc2d09bbffa56bf9c96fda6cb946b4ac6014b513bbed0f517215219e9960802
-      size: 4249164
-      source: upstream
-      state: retained
-      format: deb
-      identity:
-        name: ghrepo
-        version: 0.7.0
-        architecture: arm64
-      retained_at: "2026-11-09T17:25:17Z"
-    - path: deb/pool/ghrepo_0.8.0_amd64_edc8c27c5b51.deb
-      url: https://github.com/asciimoth/ghrepo/releases/download/v0.8.0/ghrepo_0.8.0_amd64.deb
-      comment: Tool for hosting deb/rm repos on GH pages
-      source_url: https://github.com/asciimoth/ghrepo
-      tags:
-        - apt
-        - cli
-        - deb
-        - dnf
-        - github-pages
-        - gpg
-        - package-repository
-        - rpm
-      sha256: edc8c27c5b51a7e05c2ffb7b326901cfe13a20a22e1846bfb6c23fab6f422b32
-      size: 4714464
-      source: upstream
-      state: retained
-      format: deb
-      identity:
-        name: ghrepo
-        version: 0.8.0
-        architecture: amd64
-      retained_at: "2026-11-09T17:43:14Z"
-    - path: deb/pool/ghrepo_0.8.0_arm64_3a368d37e332.deb
-      url: https://github.com/asciimoth/ghrepo/releases/download/v0.8.0/ghrepo_0.8.0_arm64.deb
-      comment: Tool for hosting deb/rm repos on GH pages
-      source_url: https://github.com/asciimoth/ghrepo
-      tags:
-        - apt
-        - cli
-        - deb
-        - dnf
-        - github-pages
-        - gpg
-        - package-repository
-        - rpm
-      sha256: 3a368d37e33296ab500f82fa4b897442e7cb7330b9d31d76daf49f3dc9647429
-      size: 4258540
-      source: upstream
-      state: retained
-      format: deb
-      identity:
-        name: ghrepo
-        version: 0.8.0
-        architecture: arm64
-      retained_at: "2026-11-09T17:43:14Z"
-    - path: deb/pool/ghrepo_0.8.1_amd64_9f4831cb3c1d.deb
-      url: https://github.com/asciimoth/ghrepo/releases/download/v0.8.1/ghrepo_0.8.1_amd64.deb
-      comment: Tool for hosting deb/rm repos on GH pages
-      source_url: https://github.com/asciimoth/ghrepo
-      tags:
-        - apt
-        - cli
-        - deb
-        - dnf
-        - github-pages
-        - gpg
-        - package-repository
-        - rpm
-      sha256: 9f4831cb3c1d742a5278087473b29340f4f0a967a8a930f9bdf140afacd679ee
-      size: 4716908
-      source: upstream
-      state: retained
-      format: deb
-      identity:
-        name: ghrepo
-        version: 0.8.1
-        architecture: amd64
-      retained_at: "2026-11-11T11:26:29Z"
-    - path: deb/pool/ghrepo_0.8.1_arm64_d0deeafbf49f.deb
-      url: https://github.com/asciimoth/ghrepo/releases/download/v0.8.1/ghrepo_0.8.1_arm64.deb
-      comment: Tool for hosting deb/rm repos on GH pages
-      source_url: https://github.com/asciimoth/ghrepo
-      tags:
-        - apt
-        - cli
-        - deb
-        - dnf
-        - github-pages
-        - gpg
-        - package-repository
-        - rpm
-      sha256: d0deeafbf49f2d2791b0203f0355c55ec6342a3f5331bdc429352b14d3ad2a68
-      size: 4260410
-      source: upstream
-      state: retained
-      format: deb
-      identity:
-        name: ghrepo
-        version: 0.8.1
-        architecture: arm64
-      retained_at: "2026-11-11T11:26:29Z"
-    - path: deb/pool/ghrepo_0.9.0_amd64_9530a798c4ff.deb
-      url: https://github.com/asciimoth/ghrepo/releases/download/v0.9.0/ghrepo_0.9.0_amd64.deb
-      comment: Tool for hosting deb/rm repos on GH pages
-      source_url: https://github.com/asciimoth/ghrepo
-      tags:
-        - apt
-        - cli
-        - deb
-        - dnf
-        - github-pages
-        - gpg
-        - package-repository
-        - rpm
-      sha256: 9530a798c4ffc0a243b5dcb347e9e96a7c1687df3f5d1337487cfd1cc80d3de6
-      size: 4718200
-      source: upstream
-      state: retained
-      format: deb
-      identity:
-        name: ghrepo
-        version: 0.9.0
-        architecture: amd64
-      retained_at: "2026-11-11T19:00:05Z"
-    - path: deb/pool/ghrepo_0.9.0_arm64_6c558cc47896.deb
-      url: https://github.com/asciimoth/ghrepo/releases/download/v0.9.0/ghrepo_0.9.0_arm64.deb
-      comment: Tool for hosting deb/rm repos on GH pages
-      source_url: https://github.com/asciimoth/ghrepo
-      tags:
-        - apt
-        - cli
-        - deb
-        - dnf
-        - github-pages
-        - gpg
-        - package-repository
-        - rpm
-      sha256: 6c558cc478967f6e7866c856dad883f6dd12c2c0656308ed6b7c6fa83054d378
-      size: 4261514
-      source: upstream
-      state: retained
-      format: deb
-      identity:
-        name: ghrepo
-        version: 0.9.0
-        architecture: arm64
-      retained_at: "2026-11-11T19:00:05Z"
     - path: deb/pool/ghrepo_0.9.1_amd64_bc3e070d1508.deb
       url: https://github.com/asciimoth/ghrepo/releases/download/v0.9.1/ghrepo_0.9.1_amd64.deb
       comment: Tool for hosting deb/rm repos on GH pages
@@ -878,48 +624,6 @@ packages:
         name: yggd
         version: 0.2.0
         architecture: i386
-    - path: deb/pool/zpg_0.1.0_amd64_34fec2ecca52.deb
-      url: https://github.com/asciimoth/zpg/releases/download/v0.1.0/zpg_0.1.0_linux_amd64.deb
-      comment: Standalone cli supervisor for zig progress protocol
-      source_url: https://github.com/asciimoth/zpg
-      sha256: 34fec2ecca52096a4a5d182e4d748e95438098ee3ad40be6f13e3b0929a4d8d3
-      size: 1340664
-      source: upstream
-      state: retained
-      format: deb
-      identity:
-        name: zpg
-        version: 0.1.0
-        architecture: amd64
-      retained_at: "2026-11-11T23:42:24Z"
-    - path: deb/pool/zpg_0.1.0_arm64_eda730c2e1e6.deb
-      url: https://github.com/asciimoth/zpg/releases/download/v0.1.0/zpg_0.1.0_linux_arm64.deb
-      comment: Standalone cli supervisor for zig progress protocol
-      source_url: https://github.com/asciimoth/zpg
-      sha256: eda730c2e1e64e1fddef721fcdd42da49be83ecc50a6db926fd8e0ffad68ad60
-      size: 1303988
-      source: upstream
-      state: retained
-      format: deb
-      identity:
-        name: zpg
-        version: 0.1.0
-        architecture: arm64
-      retained_at: "2026-11-11T23:42:24Z"
-    - path: deb/pool/zpg_0.1.0_i386_b36042b37316.deb
-      url: https://github.com/asciimoth/zpg/releases/download/v0.1.0/zpg_0.1.0_linux_386.deb
-      comment: Standalone cli supervisor for zig progress protocol
-      source_url: https://github.com/asciimoth/zpg
-      sha256: b36042b3731602951cf208da0b0b8dda06363f2e47d21adf57f6e1cf62086ddb
-      size: 1376502
-      source: upstream
-      state: retained
-      format: deb
-      identity:
-        name: zpg
-        version: 0.1.0
-        architecture: i386
-      retained_at: "2026-11-11T23:42:24Z"
     - path: deb/pool/zpg_0.2.0_amd64_4f07fa8ae45a.deb
       url: https://github.com/asciimoth/zpg/releases/download/v0.2.0/zpg_0.2.0_linux_amd64.deb
       comment: Standalone cli supervisor for zig progress protocol
@@ -1280,7 +984,7 @@ packages:
       sha256: 87720a43af6a4d834ecfde0e2eb8d748e77a7c8f2831e1d0bf9fb1246f7ac681
       size: 16570309
       source: upstream
-      state: active
+      state: retained
       format: rpm
       identity:
         name: almagest
@@ -1288,6 +992,7 @@ packages:
         version: 0.2.0
         release: "1"
         architecture: aarch64
+      retained_at: "2026-12-19T18:44:11Z"
     - path: rpm/packages/almagest-0_0.2.0-1.x86_64.244e2658ad1e.rpm
       url: https://github.com/asciimoth/almagest/releases/download/v0.2.0/almagest_0.2.0_linux_amd64.rpm
       comment: Visual network toolkit based on a node graph.
@@ -1309,12 +1014,71 @@ packages:
       sha256: 244e2658ad1ea3141740e5c04ee7ee598f76a91005f3b46a1deff21d6c8fcc11
       size: 29003193
       source: upstream
-      state: active
+      state: retained
       format: rpm
       identity:
         name: almagest
         epoch: "0"
         version: 0.2.0
+        release: "1"
+        architecture: x86_64
+      retained_at: "2026-12-19T18:44:11Z"
+    - path: rpm/packages/almagest-0_0.3.0-1.aarch64.a99facec7e5b.rpm
+      url: https://github.com/asciimoth/almagest/releases/download/v0.3.0/almagest_0.3.0_linux_arm64.rpm
+      comment: '[WIP pre-alpha] Visual network toolkit based on a node graph.'
+      source_url: https://github.com/asciimoth/almagest
+      tags:
+        - dns
+        - firewall
+        - golang
+        - gonnect
+        - networking
+        - node-editor
+        - proxy
+        - routing
+        - socks
+        - tcp-ip-stack
+        - tor
+        - vpn
+        - wireguard
+      sha256: a99facec7e5bd5b2a33821525e6f1d07e80634edcfd53c326661541b5f1cc510
+      size: 23628863
+      source: upstream
+      state: active
+      format: rpm
+      identity:
+        name: almagest
+        epoch: "0"
+        version: 0.3.0
+        release: "1"
+        architecture: aarch64
+    - path: rpm/packages/almagest-0_0.3.0-1.x86_64.2ded824c9067.rpm
+      url: https://github.com/asciimoth/almagest/releases/download/v0.3.0/almagest_0.3.0_linux_amd64.rpm
+      comment: '[WIP pre-alpha] Visual network toolkit based on a node graph.'
+      source_url: https://github.com/asciimoth/almagest
+      tags:
+        - dns
+        - firewall
+        - golang
+        - gonnect
+        - networking
+        - node-editor
+        - proxy
+        - routing
+        - socks
+        - tcp-ip-stack
+        - tor
+        - vpn
+        - wireguard
+      sha256: 2ded824c90679b2605c637f9a819c7d2c8a91aaa3ff456b306063454d1fc6bb8
+      size: 38383488
+      source: upstream
+      state: active
+      format: rpm
+      identity:
+        name: almagest
+        epoch: "0"
+        version: 0.3.0
         release: "1"
         architecture: x86_64
     - path: rpm/packages/almagest-app-0_0.1.0-1.x86_64.af464a4cbb20.rpm
@@ -1354,12 +1118,42 @@ packages:
       sha256: 16fa49f3ef765c8d278f57545b2f24dd317addc7e923bb3d1fc0ee1717cc1519
       size: 3366449
       source: upstream
-      state: active
+      state: retained
       format: rpm
       identity:
         name: almagest-app
         epoch: "0"
         version: 0.2.0
+        release: "1"
+        architecture: x86_64
+      retained_at: "2026-12-19T18:44:11Z"
+    - path: rpm/packages/almagest-app-0_0.3.0-1.x86_64.d5ae8506fa7a.rpm
+      url: https://github.com/asciimoth/almagest/releases/download/v0.3.0/almagest-app_0.3.0_linux_amd64.rpm
+      comment: '[WIP pre-alpha] Visual network toolkit based on a node graph.'
+      source_url: https://github.com/asciimoth/almagest
+      tags:
+        - dns
+        - firewall
+        - golang
+        - gonnect
+        - networking
+        - node-editor
+        - proxy
+        - routing
+        - socks
+        - tcp-ip-stack
+        - tor
+        - vpn
+        - wireguard
+      sha256: d5ae8506fa7a39aa191ac782db8f850e739237f878c118c5e42ba2155c779df0
+      size: 3483407
+      source: upstream
+      state: active
+      format: rpm
+      identity:
+        name: almagest-app
+        epoch: "0"
+        version: 0.3.0
         release: "1"
         architecture: x86_64
     - path: rpm/packages/ghrepo-0_0.6.1-1.aarch64.32f722b06efb.rpm
